@@ -38,15 +38,19 @@ The model learns patterns from processed musical events and uses them to predict
 ```text
 CodeAlpha_Music_Generation/
 │
+├── CodeAlpha_Music_Generation/
+│
 ├── app.py
 ├── preprocess.py
 ├── train_model.py
 ├── generate_music.py
 ├── requirements.txt
 ├── README.md
+├── .gitignore
 ├── melodymind_model.keras
+├── melodymind_generated.mid
 ├── note_mapping.json
-└── processed_notes.pkl
+└── processed_notes.json
 ```
 
 *Note: The project structure may include additional files and folders.*
@@ -56,8 +60,7 @@ CodeAlpha_Music_Generation/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/CodeAlpha_Music_Generation.git
-```
+git clone https://github.com/PriyadarshaniDevsani/CodeAlpha_Music_Generation.git```
 
 ### 2. Navigate to the Project Folder
 
